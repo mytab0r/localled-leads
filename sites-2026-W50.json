@@ -1,0 +1,36 @@
+{
+ "week": "2026-W50",
+ "bad_sites": 353,
+ "cities": [
+  "almaty",
+  "astana",
+  "ekaterinburg",
+  "kazan",
+  "krasnodar",
+  "novosibirsk",
+  "rostov",
+  "samara",
+  "ufa",
+  "voronezh"
+ ],
+ "audited": 1196,
+ "verified": 952,
+ "blocked": 106,
+ "dropped": {
+  "junk": 11864,
+  "social": 306,
+  "dup": 3963,
+  "quota": 7325,
+  "phone": 5413,
+  "chain": 4196
+ },
+ "avg_score": 2.2,
+ "no_https": 261,
+ "dead": 204,
+ "price_rub": {
+  "sites": "1 990",
+  "sites5": "4 900"
+ },
+ "contact": "factory@pxbt.app",
+ "license": "ODbL (OpenStreetMap)"
+}
