@@ -1,41 +1,41 @@
 ﻿city,name,rubric,phone,site,score,https,mobile,forms,seo,speed,issues,kb,secs,map_url
-almaty,SoftDeCo,company,+772*****120,http://www.softdeco.com,2,0,0,0,2,0,"no-https,no-viewport,no-form,slow",31,9.6,https://www.openstreetmap.org/node/8820407018
-astana,ШашлычОк,fast_food,+7 7********900,https://shashlychok.kz,4,2,1,0,1,0,"no-form,weak-seo,slow",453,2.1,https://www.openstreetmap.org/node/12049030088
-ekaterinburg,Академический,dentist,+7 (***********-79,https://www.stom-akadem.ru/,5,2,0,0,1,2,"no-viewport,no-form,weak-seo",8,0.7,https://www.openstreetmap.org/node/2320345518
-kazan,Казанская клиника,clinic,+7 8*******550,https://www.sberbank.ru,2,0,0,0,1,1,"bad-ssl,no-viewport,no-form,weak-seo",1,2.5,https://www.openstreetmap.org/node/3451135106
-krasnodar,Эмекс,car_parts,+7 9*******090,http://www.2440090.ru,1,0,0,0,0,1,"bad-ssl,no-viewport,no-form,weak-seo",0,3.5,https://www.openstreetmap.org/node/5070845521
-novosibirsk,Автомастерская по ремонту и замене автостекол,car_repair,+738*****514,http://avtosteklo-nsk.ru/index.htm,3,0,0,0,1,2,"no-https,no-viewport,no-form,weak-seo",6,0.3,https://www.openstreetmap.org/node/5492714921
-rostov,Пчёлка,veterinary,+786*****396,https://www.klinika-pchelka.narod.ru/,3,0,0,0,1,2,"bad-ssl,no-viewport,no-form,weak-seo",14,0.9,https://www.openstreetmap.org/node/3825549258
-samara,АВТОВИЖЕН Плюс,car_parts,+792*****704,https://www.avtovision.ru/,3,0,0,0,1,2,"bad-ssl,no-viewport,no-form,weak-seo",14,2.0,https://www.openstreetmap.org/node/6361344385
-ufa,Капитал Медицинское Страхование,insurance,+7 3*******354,https://kapmed.ru/,2,2,0,0,0,0,"no-viewport,no-form,weak-seo,slow",585,0.8,https://www.openstreetmap.org/node/7505927791
-voronezh,Ташир,fast_food,+7 8*******910,http://tashirpizza.ru/,2,0,0,0,0,2,"no-https,no-viewport,no-form,weak-seo",13,0.2,https://www.openstreetmap.org/node/779176604
-almaty,Bank of Astana JSC,company,+772*****060,https://www.bankastana.kz/,4,0,2,0,1,1,"bad-ssl,no-form,weak-seo",191,3.8,https://www.openstreetmap.org/node/4328597490
-astana,Alit,doityourself,+7 7********450,https://alit.kz/,5,2,2,0,1,0,"no-form,weak-seo,slow",585,0.6,https://www.openstreetmap.org/node/11345949823
-ekaterinburg,Глазурит,car,+7 3*******200,https://glazurit.lada.ru/,5,2,0,0,1,2,"no-viewport,no-form,weak-seo",38,0.7,https://www.openstreetmap.org/node/1335394494
-kazan,Кан Авто,car,+7 8*******030,http://kan-avto.lada.ru,3,0,0,0,1,2,"no-https,no-viewport,no-form,weak-seo",38,0.5,https://www.openstreetmap.org/node/1790691861
-krasnodar,РоллПроф,company,+7 9*******884,http://xn--k1aahcece7a.xn--p1ai,2,2,0,0,0,0,"no-viewport,no-form,weak-seo,slow",13,15.7,https://www.openstreetmap.org/node/5197629423
-novosibirsk,АЦ Новосибирск,car,+7 3*******367,http://www.audi-novosibirsk.ru/,4,0,0,0,2,2,"no-https,no-viewport,no-form",12,0.3,https://www.openstreetmap.org/node/1218536399
-rostov,Корова,restaurant,+786*****295,http://cowbar.ru,5,0,2,0,2,1,"no-https,no-form",144,0.5,https://www.openstreetmap.org/node/4790157524
-samara,Зов Джунглей,pet,+7 8*******329,https://www.zov-jungle.narod.ru/,4,0,0,0,2,2,"bad-ssl,no-viewport,no-form",15,1.9,https://www.openstreetmap.org/node/1985519289
-ufa,Автозапчасти на иномарки,car_parts,+7 9*******351,https://avtozap-ufa.ru/,4,2,0,0,0,2,"no-viewport,no-form,weak-seo",4,1.0,https://www.openstreetmap.org/node/2541216922
-voronezh,Sportiv,bicycle,+7 4*********-02,http://bikes.sportiv.ru/,4,2,0,0,0,2,"no-viewport,no-form,weak-seo",13,1.4,https://www.openstreetmap.org/node/2297571885
-almaty,Comstore,mobile_phone,8727****423,http://comstore.kz,0,0,0,0,0,0,dead,0,2.5,https://www.openstreetmap.org/node/4324663392
-astana,12 Месяцев,doityourself,+7 (********325,http://www.12mv.kz,0,0,0,0,0,0,dead,0,3.1,https://www.openstreetmap.org/node/4931059090
-ekaterinburg,Car-ton,car_repair,+7 3*******224,http://www.car-ton.ru,0,0,0,0,0,0,dead,0,6.0,https://www.openstreetmap.org/node/3062946037
-kazan,AVGservice,car_repair,+7 8*******470,http://avgservis.ru/,0,0,0,0,0,0,dead,0,2.6,https://www.openstreetmap.org/node/5104085721
-krasnodar,Grey Bear,pub,+7 8*******877,http://www.beef-and-beer.ru/,0,0,0,0,0,0,dead,0,2.8,https://www.openstreetmap.org/node/2497793498
-novosibirsk,Beefy,bar,+7 9*******262,https://beefymeatbar.ru/,0,0,0,0,0,0,dead,0,3.0,https://www.openstreetmap.org/node/4599364390
-rostov,1000 и 1 ночь,massage,8928****030,http://1001noch.rnd,0,0,0,0,0,0,dead,0,2.6,https://www.openstreetmap.org/node/5604602022
-samara,Florida Flowers,florist,+792*****199,http://florisasmr.ru,0,0,0,0,0,0,dead,0,2.6,https://www.openstreetmap.org/node/5300432676
-ufa,033,bar,+7 9*******033,https://cafekaraoke033.ru,0,0,0,0,0,0,dead,0,5.6,https://www.openstreetmap.org/node/1104705533
-voronezh,4 комнаты,estate_agent,+7 4*******605,http://4room-vrn.ru,0,0,0,0,0,0,dead,0,2.6,https://www.openstreetmap.org/node/1739084978
-almaty,Crank Master,bicycle,+7 7********310,http://velos.kz/,0,0,0,0,0,0,dead,0,2.5,https://www.openstreetmap.org/node/5056818989
-astana,Effecto,furniture,+7 7********414,https://effecto-mebel.ru/,0,0,0,0,0,0,dead,0,4.0,https://www.openstreetmap.org/node/11853858233
-ekaterinburg,Pro-spectr,car_repair,+7 3*******102,http://pro-spectr.ru,0,0,0,0,0,0,dead,0,5.7,https://www.openstreetmap.org/node/3062946038
-kazan,Major Express,logistics,+7 8*******151,http://kazan.major-express.ru/,0,0,0,0,0,0,dead,0,2.8,https://www.openstreetmap.org/node/2334168683
-krasnodar,Iphone23,mobile_phone,+7 9*******331,http://www.iphobe23.ru,0,0,0,0,0,0,dead,0,2.6,https://www.openstreetmap.org/node/4397268293
-novosibirsk,Golden Rose,restaurant,+7 3*******332,http://www.goldenr.ru/,0,0,0,0,0,0,dead,0,2.5,https://www.openstreetmap.org/node/4149697990
-rostov,Abbey Road,pub,+7-8*******081,http://abbeyroadpub.ru/,0,0,0,0,0,0,dead,0,2.6,https://www.openstreetmap.org/node/956145812
-samara,Photo&Copy,copyshop,+7 8*******725,http://photo-copy.su,0,0,0,0,0,0,dead,0,2.6,https://www.openstreetmap.org/node/5200414521
-ufa,Face,hairdresser,+7 9*******490,https://dikidi.online/,0,0,0,0,0,0,dead,0,3.0,https://www.openstreetmap.org/node/8154394666
-voronezh,Milano Ricci,restaurant,+7 4*******888,http://milanoricci.ru/,0,0,0,0,0,0,dead,0,2.7,https://www.openstreetmap.org/node/1667269234
+krasnodar,Эмекс,car_parts,+7 9*******090,http://www.2440090.ru,0,0,0,0,0,0,"bad-ssl,no-viewport,no-form,weak-seo,slow",0,47.3,https://www.openstreetmap.org/node/5070845521
+rostov,Cats&Dogs,pet,+7 4*******535,http://www.catsdogs.ru/,4,0,0,2,2,0,"no-https,no-viewport,slow",7,28.4,https://www.openstreetmap.org/node/2259832416
+krasnodar,СТО Номер1,car_repair,+7 9*******111,https://avtoservis-n1.ru,2,0,2,0,0,0,"bad-ssl,no-form,weak-seo,slow",76,10.9,https://www.openstreetmap.org/node/1516139175
+rostov,Корова,restaurant,+786*****295,http://cowbar.ru,4,0,2,0,2,0,"no-https,no-form,slow",144,14.2,https://www.openstreetmap.org/node/4790157524
+krasnodar,"Стоматологическая клиника ""Росс-Дент""",dentist,+7 8*******397,https://www.rossdent.ru/,3,0,2,0,1,0,"bad-ssl,no-form,weak-seo,slow",35,7.7,https://www.openstreetmap.org/node/3129451830
+rostov,"ООО ""ОкеанЭксперт""",company,+792*****288,http://www.oceanexpert.ru,4,2,0,0,2,0,"no-viewport,no-form,slow",25,12.0,https://www.openstreetmap.org/node/4303714989
+krasnodar,Harat's,pub,+7 9*******103,http://www.harats.ru,4,0,1,0,3,0,"no-https,no-form,slow",115,9.2,https://www.openstreetmap.org/node/2161111525
+rostov,РНИЦ по Ростовской области,it,+7 8*******676,https://rnic-ro.ru/,4,2,2,0,0,0,"no-form,weak-seo,slow",4,8.4,https://www.openstreetmap.org/node/2687321250
+krasnodar,Sweet Beans,cafe,+7 9*******806,http://sweetbeans.ru,4,0,2,0,2,0,"no-https,no-form,slow",3,12.3,https://www.openstreetmap.org/node/344584394
+rostov,Велопрестиж,bicycle,8863****914,http://www.velopr.ru,5,0,2,2,1,0,"no-https,weak-seo,slow",36,7.0,https://www.openstreetmap.org/node/5033212322
+krasnodar,Первый Лада Центр,car,+7 8*******707,https://plc.lada.ru,4,2,0,0,1,1,"no-viewport,no-form,weak-seo",38,2.1,https://www.openstreetmap.org/node/662566710
+rostov,Клик,computer,+7 8**********-33,http://click-don.ru/,5,0,2,0,2,1,"no-https,no-form",5,4.6,https://www.openstreetmap.org/node/3939308892
+krasnodar,Fratelli,restaurant,+7 8*******517,http://www.fratelli-restaurant.com/,5,0,2,0,3,0,"no-https,no-form,slow",34,11.8,https://www.openstreetmap.org/node/1813797506
+rostov,Макс моторс,car_repair,8863****000,http://www.maxmotors.ru,5,0,2,0,2,1,"no-https,no-form",11,4.6,https://www.openstreetmap.org/node/3809922758
+krasnodar,RSS,computer_repair,+7 8*******693,http://www.rss.ru/regions/krasnodar,5,0,0,0,3,2,"no-https,no-viewport,no-form",33,1.6,https://www.openstreetmap.org/node/4563995163
+rostov,ББС ТУР,travel_agency,+786*****311,https://www.bbs-tour.ru/,6,2,2,0,2,0,"no-form,slow",62,12.3,https://www.openstreetmap.org/node/4629402291
+krasnodar,"АО КПЗ ""Каскад""",foundation,+7 8*******526,https://kpzkaskad.ru/,5,2,0,2,1,0,"no-viewport,weak-seo,slow",27,32.0,https://www.openstreetmap.org/node/5621684503
+rostov,Городская служба проката велосипедов,rental,+7 9*******326,http://www.prokatvrostove.ru,6,0,2,2,2,0,"no-https,slow",37,30.1,https://www.openstreetmap.org/node/2318627481
+krasnodar,Адвокат Кирющенко Ирина Игоревна,lawyer,+7 9*******233,http://advokat-v-krasnodare.ru,5,0,2,0,2,1,"no-https,no-form",22,2.6,https://www.openstreetmap.org/node/4698490689
+rostov,Доктор Айболит,pet,8 86******030,https://doktor-aibolit.net/,6,2,2,0,2,0,"no-form,slow",32,20.4,https://www.openstreetmap.org/node/2321693134
+almaty,Comstore,mobile_phone,8727****423,http://comstore.kz,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/4324663392
+astana,12 Месяцев,doityourself,+7 (********325,http://www.12mv.kz,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/4931059090
+ekaterinburg,Car-ton,car_repair,+7 3*******224,http://www.car-ton.ru,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/3062946037
+kazan,AVGservice,car_repair,+7 8*******470,http://avgservis.ru/,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/5104085721
+krasnodar,Grey Bear,pub,+7 8*******877,http://www.beef-and-beer.ru/,0,0,0,0,0,0,dead,0,7.7,https://www.openstreetmap.org/node/2497793498
+novosibirsk,Golden Rose,restaurant,+7 3*******332,http://www.goldenr.ru/,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/4149697990
+rostov,Abbey Road,pub,+7-8*******081,http://abbeyroadpub.ru/,0,0,0,0,0,0,dead,0,25.6,https://www.openstreetmap.org/node/956145812
+samara,Florida Flowers,florist,+792*****199,http://florisasmr.ru,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/5300432676
+ufa,Gold,massage,+7 9*******217,http://m.goldufa.ru/,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/5260324321
+voronezh,4 комнаты,estate_agent,+7 4*******605,http://4room-vrn.ru,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/1739084978
+almaty,Crank Master,bicycle,+7 7********310,http://velos.kz/,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/5056818989
+astana,Kazakh food,cafe,8701****568,http://www.beshbarmak.kz,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/4361681890
+ekaterinburg,Chantal,beauty,+734*****991,http://www.chantal-clinic.ru/,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/2334986310
+kazan,Beerhouse,restaurant,+7 8*******824,http://beerhouse-kazan.ru/,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/4231543790
+krasnodar,Old School Bar,bar,+7 9*******313,http://oldschoolbar.ru/,0,0,0,0,0,0,dead,0,15.3,https://www.openstreetmap.org/node/2160827004
+novosibirsk,Miele Центр,electronics,+7 3*******085,http://Miele.ru,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/4346974590
+rostov,Arts House,restaurant,+7 8*********-37,https://artshouse.gidm.ru/,0,0,0,0,0,0,dead,0,25.6,https://www.openstreetmap.org/node/3478776292
+samara,Photo&Copy,copyshop,+7 8*******725,http://photo-copy.su,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/5200414521
+ufa,Sky Lounge,restaurant,+7 3*******140,http://skylounge-ufa.ru/,0,0,0,0,0,0,dead,0,2.0,https://www.openstreetmap.org/node/4350915841
+voronezh,Milano Ricci,restaurant,+7 4*******888,http://milanoricci.ru/,0,0,0,0,0,0,dead,0,2.1,https://www.openstreetmap.org/node/1667269234
