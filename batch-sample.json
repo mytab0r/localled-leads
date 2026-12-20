@@ -1,0 +1,222 @@
+[
+ {
+  "domain": "12mv.kz",
+  "score": 0,
+  "status": "dead",
+  "https": 0,
+  "mobile": 0,
+  "forms": 0,
+  "seo": 0,
+  "speed": 0,
+  "issues": "dead"
+ },
+ {
+  "domain": "2440090.ru",
+  "score": 0,
+  "status": "ok",
+  "https": 0,
+  "mobile": 0,
+  "forms": 0,
+  "seo": 0,
+  "speed": 0,
+  "issues": "bad-ssl,no-viewport,no-form,weak-seo,slow"
+ },
+ {
+  "domain": "catsdogs.ru",
+  "score": 36,
+  "status": "ok",
+  "https": 0,
+  "mobile": 0,
+  "forms": 2,
+  "seo": 2,
+  "speed": 0,
+  "issues": "no-https,no-viewport,slow"
+ },
+ {
+  "domain": "1v.kz",
+  "score": 73,
+  "status": "ok",
+  "https": 2,
+  "mobile": 2,
+  "forms": 0,
+  "seo": 3,
+  "speed": 1,
+  "issues": "no-form"
+ },
+ {
+  "domain": "ace-ekb.ru",
+  "score": 82,
+  "status": "ok",
+  "https": 0,
+  "mobile": 2,
+  "forms": 2,
+  "seo": 3,
+  "speed": 2,
+  "issues": "no-https"
+ },
+ {
+  "domain": "2200303.ru",
+  "score": 0,
+  "status": "dead",
+  "https": 0,
+  "mobile": 0,
+  "forms": 0,
+  "seo": 0,
+  "speed": 0,
+  "issues": "dead"
+ },
+ {
+  "domain": "avtoservis-n1.ru",
+  "score": 18,
+  "status": "ok",
+  "https": 0,
+  "mobile": 2,
+  "forms": 0,
+  "seo": 0,
+  "speed": 0,
+  "issues": "bad-ssl,no-form,weak-seo,slow"
+ },
+ {
+  "domain": "advokat-v-krasnodare.ru",
+  "score": 45,
+  "status": "ok",
+  "https": 0,
+  "mobile": 2,
+  "forms": 0,
+  "seo": 2,
+  "speed": 1,
+  "issues": "no-https,no-form"
+ },
+ {
+  "domain": "9v.ru",
+  "score": 73,
+  "status": "ok",
+  "https": 2,
+  "mobile": 2,
+  "forms": 2,
+  "seo": 2,
+  "speed": 0,
+  "issues": "slow"
+ },
+ {
+  "domain": "4slovo.kz",
+  "score": 100,
+  "status": "ok",
+  "https": 2,
+  "mobile": 2,
+  "forms": 2,
+  "seo": 3,
+  "speed": 2,
+  "issues": ""
+ },
+ {
+  "domain": "25.astana-school.kz",
+  "score": 0,
+  "status": "dead",
+  "https": 0,
+  "mobile": 0,
+  "forms": 0,
+  "seo": 0,
+  "speed": 0,
+  "issues": "dead"
+ },
+ {
+  "domain": "ellada-clinic.ru",
+  "score": 45,
+  "status": "ok",
+  "https": 2,
+  "mobile": 0,
+  "forms": 0,
+  "seo": 2,
+  "speed": 1,
+  "issues": "no-viewport,no-form"
+ },
+ {
+  "domain": "3x4photo.ru",
+  "score": 73,
+  "status": "ok",
+  "https": 2,
+  "mobile": 2,
+  "forms": 0,
+  "seo": 3,
+  "speed": 1,
+  "issues": "no-form"
+ },
+ {
+  "domain": "akbarsstrah.ru",
+  "score": 82,
+  "status": "ok",
+  "https": 2,
+  "mobile": 2,
+  "forms": 2,
+  "seo": 3,
+  "speed": 0,
+  "issues": "slow"
+ },
+ {
+  "domain": "3tolstyaka.com",
+  "score": 0,
+  "status": "dead",
+  "https": 0,
+  "mobile": 0,
+  "forms": 0,
+  "seo": 0,
+  "speed": 0,
+  "issues": "dead"
+ },
+ {
+  "domain": "fratelli-restaurant.com",
+  "score": 45,
+  "status": "ok",
+  "https": 0,
+  "mobile": 2,
+  "forms": 0,
+  "seo": 3,
+  "speed": 0,
+  "issues": "no-https,no-form,slow"
+ },
+ {
+  "domain": "7-r.org",
+  "score": 73,
+  "status": "ok",
+  "https": 2,
+  "mobile": 2,
+  "forms": 0,
+  "seo": 2,
+  "speed": 2,
+  "issues": "no-form"
+ },
+ {
+  "domain": "3z.ru",
+  "score": 91,
+  "status": "ok",
+  "https": 2,
+  "mobile": 2,
+  "forms": 2,
+  "seo": 3,
+  "speed": 1,
+  "issues": ""
+ },
+ {
+  "domain": "5zvezd.salon-line.ru",
+  "score": 0,
+  "status": "dead",
+  "https": 0,
+  "mobile": 0,
+  "forms": 0,
+  "seo": 0,
+  "speed": 0,
+  "issues": "dead"
+ },
+ {
+  "domain": "harats.ru",
+  "score": 36,
+  "status": "ok",
+  "https": 0,
+  "mobile": 1,
+  "forms": 0,
+  "seo": 3,
+  "speed": 0,
+  "issues": "no-https,no-form,slow"
+ }
+]

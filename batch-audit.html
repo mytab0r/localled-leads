@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Аудит сайтов пачками — скор 0–100 и список проблем</title>
+<meta name="description" content="Пришлите CSV доменов — вернём оценку 0–100 по 5 осям (HTTPS, мобильная версия, форма, SEO, скорость) и список проблем по каждому. 990 ₽ за 100 доменов, 4 900 ₽/мес до 1000.">
+<style>
+:root{--bg:#0b0d10;--card:#14181d;--line:#242a33;--fg:#e8ecf1;--dim:#9aa6b2;--acc:#60a5fa;--ok:#34d399;--warn:#fbbf24}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:920px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em}
+.lead{color:var(--dim);font-size:18px;margin:0 0 28px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:0 0 30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card b{display:block;font-size:26px;color:var(--acc);font-variant-numeric:tabular-nums}
+.card span{color:var(--dim);font-size:14px}
+.cta{display:inline-block;background:var(--acc);color:#06121f;font-weight:650;padding:14px 22px;border-radius:12px;text-decoration:none;margin:8px 10px 8px 0}
+.alt{display:inline-block;border:1px solid var(--line);color:var(--fg);padding:13px 20px;border-radius:12px;text-decoration:none;margin:8px 0}
+h2{font-size:20px;margin:36px 0 10px}
+p,li{color:var(--dim)}
+ul{padding-left:20px}li{margin:6px 0}
+.table-wrapper{container-type:inline-size;overflow:auto;max-inline-size:100%;max-block-size:min(620px,80vh);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 8px}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
+thead{position:sticky;inset-block-start:0;z-index:1;background:var(--card)}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+thead th{color:var(--dim);font-weight:500;white-space:nowrap}
+tbody th{font-weight:600;white-space:nowrap}
+tbody th{position:sticky;inset-inline-start:0;background:var(--card)}
+td{color:var(--fg)}
+@container (width < 620px){
+  table,tbody,tr,th,td{display:block}
+  thead{display:none}
+  tr{margin-block-end:12px;border:1px solid var(--line);border-radius:10px;padding:4px 0}
+  tbody th{position:static;border-bottom:1px solid var(--line)}
+  td{border:0;padding:4px 10px}
+  td::before{content:attr(data-label) ": ";color:var(--dim)}
+}
+code{background:#1b2028;padding:1px 6px;border-radius:6px;font-size:13px}
+footer{color:#8b98a5;font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+</style></head><body><main>
+<p><a class="alt" href="index.html">← Локальные лиды</a> <a class="alt" href="sites.html">Пак «плохие сайты»</a></p>
+<h1>Аудит сайтов пачками: скор 0–100 и список проблем</h1>
+<p class="lead">Пришлите список доменов — получите по каждому оценку 0–100 и причины: нет HTTPS или битый
+сертификат, нет мобильной версии, нет формы заявки, слабое SEO, медленный ответ. Без ручных прогонов
+в Lighthouse: один CSV/JSON на входе, один на выходе.</p>
+<div class="grid">
+  <div class="card"><b>990 ₽</b><span>за 100 доменов разово (~$12)</span></div>
+  <div class="card"><b>4 900 ₽</b><span>в месяц, до 1000 доменов</span></div>
+  <div class="card"><b>0–100</b><span>скор + причины по 5 осям</span></div>
+  <div class="card"><b>7 дней</b><span>кеш результата по домену</span></div>
+</div>
+<p><a class="cta" href="mailto:factory@pxbt.app?subject=BATCH%20audit%20100&body=%D0%9F%D1%80%D0%B8%D0%BB%D0%B0%D0%B3%D0%B0%D1%8E%20CSV%20%D1%81%20%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0%D0%BC%D0%B8%20(%D0%B4%D0%BE%20100).%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D0%B0%D1%83%D0%B4%D0%B8%D1%82%20%D0%BF%D0%B0%D1%87%D0%BA%D0%BE%D0%B9.">Заказать 100 доменов — 990 ₽</a>
+<a class="alt" href="mailto:factory@pxbt.app?subject=BATCH%20monthly%201000&body=%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D0%B0%D1%83%D0%B4%D0%B8%D1%82%20%D0%BF%D0%BE%20%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%BA%D0%B5%20%D0%B4%D0%BE%201000%20%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%2F%D0%BC%D0%B5%D1%81.">Подписка до 1000 доменов — 4 900 ₽/мес</a></p>
+<h2>Бесплатный семпл: 20 реальных доменов</h2>
+<p>Ниже — строки из <a href="batch-sample.csv">batch-sample.csv</a>, тот же формат, что вы получите за свои домены.
+Скачать: <a href="batch-sample.csv">CSV</a> · <a href="batch-sample.json">JSON</a>. В семпле есть мёртвые домены,
+плохие, средние и хорошие — чтобы было видно, как шкала ведёт себя на всём диапазоне.</p>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Бесплатный семпл аудита: 20 доменов">
+<table>
+<caption style="position:absolute;left:-9999px">Семпл аудита 20 доменов: домен, скор 0–100, статус, проблемы</caption>
+<thead><tr><th scope="col">Домен</th><th scope="col">Скор</th><th scope="col">Статус</th><th scope="col">Проблемы</th></tr></thead>
+<tbody>
+<tr><th scope="row">12mv.kz</th><td data-label="Скор">0</td><td data-label="Статус">dead</td><td data-label="Проблемы">dead</td></tr>
+<tr><th scope="row">2440090.ru</th><td data-label="Скор">0</td><td data-label="Статус">ok</td><td data-label="Проблемы">bad-ssl,no-viewport,no-form,weak-seo,slow</td></tr>
+<tr><th scope="row">catsdogs.ru</th><td data-label="Скор">36</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-https,no-viewport,slow</td></tr>
+<tr><th scope="row">1v.kz</th><td data-label="Скор">73</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-form</td></tr>
+<tr><th scope="row">ace-ekb.ru</th><td data-label="Скор">82</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-https</td></tr>
+<tr><th scope="row">2200303.ru</th><td data-label="Скор">0</td><td data-label="Статус">dead</td><td data-label="Проблемы">dead</td></tr>
+<tr><th scope="row">avtoservis-n1.ru</th><td data-label="Скор">18</td><td data-label="Статус">ok</td><td data-label="Проблемы">bad-ssl,no-form,weak-seo,slow</td></tr>
+<tr><th scope="row">advokat-v-krasnodare.ru</th><td data-label="Скор">45</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-https,no-form</td></tr>
+<tr><th scope="row">9v.ru</th><td data-label="Скор">73</td><td data-label="Статус">ok</td><td data-label="Проблемы">slow</td></tr>
+<tr><th scope="row">4slovo.kz</th><td data-label="Скор">100</td><td data-label="Статус">ok</td><td data-label="Проблемы">—</td></tr>
+<tr><th scope="row">25.astana-school.kz</th><td data-label="Скор">0</td><td data-label="Статус">dead</td><td data-label="Проблемы">dead</td></tr>
+<tr><th scope="row">ellada-clinic.ru</th><td data-label="Скор">45</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-viewport,no-form</td></tr>
+<tr><th scope="row">3x4photo.ru</th><td data-label="Скор">73</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-form</td></tr>
+<tr><th scope="row">akbarsstrah.ru</th><td data-label="Скор">82</td><td data-label="Статус">ok</td><td data-label="Проблемы">slow</td></tr>
+<tr><th scope="row">3tolstyaka.com</th><td data-label="Скор">0</td><td data-label="Статус">dead</td><td data-label="Проблемы">dead</td></tr>
+<tr><th scope="row">fratelli-restaurant.com</th><td data-label="Скор">45</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-https,no-form,slow</td></tr>
+<tr><th scope="row">7-r.org</th><td data-label="Скор">73</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-form</td></tr>
+<tr><th scope="row">3z.ru</th><td data-label="Скор">91</td><td data-label="Статус">ok</td><td data-label="Проблемы">—</td></tr>
+<tr><th scope="row">5zvezd.salon-line.ru</th><td data-label="Скор">0</td><td data-label="Статус">dead</td><td data-label="Проблемы">dead</td></tr>
+<tr><th scope="row">harats.ru</th><td data-label="Скор">36</td><td data-label="Статус">ok</td><td data-label="Проблемы">no-https,no-form,slow</td></tr>
+</tbody></table>
+</div>
+<h2>Что входит и как считается</h2>
+<ul>
+<li><b>HTTPS</b> (0–2): валидный сертификат и https, 0 — только http, нет https или битый сертификат <code>bad-ssl</code>.</li>
+<li><b>Мобильная версия</b> (0–2): meta viewport с <code>width=device-width</code> — 2, viewport без ширины — 1, нет — <code>no-viewport</code>.</li>
+<li><b>Форма заявки</b> (0–2): форма с полями — 2, форма без полей — 1, нет формы — <code>no-form</code>.</li>
+<li><b>SEO</b> (0–3): title, meta description (10+ символов), h1 — по баллу; меньше 2 — <code>weak-seo</code>.</li>
+<li><b>Скорость</b> (0–2): HTML меньше 100 КБ и ответ быстрее 2 с — 2; меньше 300 КБ и 5 с — 1; иначе <code>slow</code>.</li>
+<li><b>Итог 0–100</b> = сумма баллов / 11 × 100. Мёртвый домен (не резолвится / код отказа) получает 0 и <code>dead</code>.</li>
+</ul>
+<h2>Формат входа и выхода</h2>
+<p>Вход — CSV с колонкой <code>domain</code> (или <code>url</code> / <code>site</code> / <code>website</code>), JSON-массив строк
+или объектов <code>{"domain": "site.ru"}</code>, либо просто список доменов, по одному в строке. Дубликаты убираются, порядок сохраняется.</p>
+<p>Выход — CSV (UTF-8 с BOM, открывается в Excel) и/или JSON с полями:
+<code>domain, score, status, https, mobile, forms, seo, speed, issues</code>.
+Статусы: <code>ok</code> — сайт открылся, скор 0–100; <code>dead</code> — домен не отвечает, скор 0;
+<code>blocked</code> / <code>timeout</code> — не удалось проверить (бот-стена, гео-блок или таймаут), скор не ставим,
+в <code>issues</code> будет <code>unreachable:&lt;статус&gt;</code>.</p>
+<h2>Как получить результат</h2>
+<ol>
+<li>Пришлите CSV или список доменов на <a href="mailto:factory@pxbt.app?subject=BATCH%20audit%20100">factory@pxbt.app</a> (до 100 доменов — 990 ₽; подписка до 1000 в месяц — 4 900 ₽).</li>
+<li>Выставим счёт; после оплаты пришлём CSV и JSON с оценками и проблемами в течение рабочего дня.</li>
+<li>Для подписки присылайте новый CSV раз в месяц (или чаще) — вернём свежий аудит с учётом 7-дневного кеша.</li>
+</ol>
+<h2>Честные ограничения</h2>
+<ul>
+<li>Аудит по открытому HTML без браузера: не видит JS-рендеринг, поэтому SPA может получить заниженный SEO-скор.</li>
+<li>Дизайн, вкус и конверсия не оцениваются — только технические и базовые SEO-признаки.</li>
+<li>Если сайт не открылся из-за бот-стены или гео-блока, мы не пишем «плохой» и не ставим скор — помечаем <code>unreachable</code>.</li>
+<li>Доступность и скорость измеряются с нашего сервера; это не лабораторный Lighthouse и не Core Web Vitals из Chrome.</li>
+<li>Кеш результата — 7 дней (мёртвые — 1 день); повторный прогон в тот же период не тратит лимит подписки.</li>
+</ul>
+<footer>Аудит: HTTP-проверка без браузера, 5 осей. Заявки: factory@pxbt.app · <a href="index.html">локальные лиды</a> · <a href="sites.html">пак плохих сайтов</a></footer>
+</main></body></html>
